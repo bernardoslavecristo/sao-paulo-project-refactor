@@ -1,0 +1,16 @@
+{
+  "mae": 20.0,
+  "r2": NaN,
+  "features": [
+    "Condo",
+    "Size",
+    "Rooms",
+    "Toilets",
+    "Suites",
+    "Parking",
+    "Elevator",
+    "Furnished",
+    "Swimming Pool",
+    "New"
+  ]
+}

@@ -1,0 +1,6 @@
+Price,Condo,Size,Rooms,Toilets,Suites,Parking,Elevator,Furnished,Swimming Pool,New,District,Negotiation Type,Property Type,Latitude,Longitude
+1000,200,45,2,1,0,1,1,0,0,0,Centro,rent,apartment,-23.5,-46.6
+1500,250,60,3,2,1,1,1,1,0,0,Zona Sul,rent,apartment,-23.6,-46.65
+2000,300,80,3,2,1,2,1,0,1,1,Zona Norte,rent,apartment,-23.55,-46.62
+2500,350,100,4,3,2,2,1,1,1,1,Zona Leste,rent,apartment,-23.58,-46.64
+3000,400,120,4,3,2,2,1,0,1,1,Centro,rent,apartment,-23.52,-46.61
